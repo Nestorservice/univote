@@ -60,7 +60,7 @@ UNI-VOTE est une plateforme web complète permettant d'organiser des scrutins in
 
 ### 1. Cloner le projet
 ```bash
-git clone https://github.com/votre-repo/univote.git
+git clone https://github.com/Nestorservice/univote.git
 cd univote
 ```
 

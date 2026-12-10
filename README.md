@@ -66,7 +66,7 @@ cd univote
 
 ### 2. Configurer les variables d'environnement
 ```bash
-cp .env.example .env
+# Créez un fichier .env à la racine (aucun modèle .env.example n’est fourni).
 # Éditer .env avec vos valeurs (JWT_SECRET, Notch Pay keys, etc.)
 ```
 
@@ -116,7 +116,7 @@ univote/
 │
 ├── docker-compose.yml          # Orchestration dev
 ├── docker-compose.prod.yml     # Override production
-├── .env.example                # Template variables
+├── .env                        # Configuration locale à créer (ne pas versionner)
 └── README.md
 ```
 
